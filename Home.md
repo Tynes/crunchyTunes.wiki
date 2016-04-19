@@ -1,17 +1,18 @@
 Welcome to the crunchyTunes wiki!
 
 Two different roles
--Dictator
--Pleb
+- Dictator
+- Pleb
 
 Pleb view
--Search
--Playlist, view only
--Chat
--Voting
+- Search
+- Playlist, view only
+- Chat
+- Voting
+
 Dictator view
--Playlist, control
--Chat
+- Playlist, control
+- Chat
 
 
 
